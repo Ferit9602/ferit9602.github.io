@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ferit Birdal - Kişisel Web Sitesi</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-mark">&lt;/&gt;</span>
+                    <span class="logo-text">Ferit Birdal</span>
+                </a>
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link">Anasayfa</a>
+                <a href="hakkimda.html" class="nav-link">Hakkımda</a>
+                <a href="projeler.html" class="nav-link">Projeler</a>
+                <a href="galeri.html" class="nav-link">Galeri</a>
+                <a href="iletisim.html" class="nav-link">İletişim</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="home.html" class="nav-lang">English</a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Menü">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <h1 class="hero-title">Merhaba, ben Ferit Birdal</h1>
+                    <p class="hero-subtitle">
+                        Akdeniz Üniversitesi Bilgisayar Programcılığı öğrencisiyim.
+                        Web geliştirme, animasyon ve yazılım alanlarında kendimi geliştiriyorum.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="projeler.html" class="btn">Projelerimi Gör</a>
+                        <a href="hakkimda.html" class="btn btn-outline">Hakkımda</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p><strong>Kısa Profil</strong></p>
+                    <p>2002 doğumluyum. Antalya Lisesi mezunuyum, 2023'ten beri aktif olarak çalışıyorum.</p>
+                    <p>Şu anda ağırlıklı olarak HTML5, CSS3, .NET Core ve Python ile projeler geliştiriyorum.</p>
+                    <p style="margin-top:8px;"><strong>Teknolojiler:</strong> HTML, CSS, JS, .NET Core, Python, Adobe Animate</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ÖNE ÇIKAN PROJE -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projeler</h2>
+                    <p>Şu anda üzerinde çalıştığım projelerden kısa bir örnek.</p>
+                </div>
+
+                <div class="grid-2">
+                    <article class="card">
+                        <p class="meta">WEB PROJESİ</p>
+                        <h3>Bütünleme Projesi (GitHub)</h3>
+                        <p>
+                            .NET ve web teknolojileri kullanılarak geliştirilen bir proje.
+                            Detaylara GitHub üzerinden erişebilirsiniz.
+                        </p>
+                        <p style="margin-top:6px;">
+                            GitHub:
+                            <a href="https://github.com/Ferit9602/Butunleme" target="_blank">
+                                github.com/Ferit9602/Butunleme
+                            </a>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERİ ÖRNEKLERİ -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Galeri</h2>
+                    <p>Çalışmalarımdan ve beni yansıtan fotoğraflardan bazı örnekler.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="img/galeri1.jpg" alt="Galeri fotoğrafı 1">
+                        <div style="padding:8px;"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/galeri2.jpg" alt="Galeri fotoğrafı 2">
+                        <div style="padding:8px;"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/galeri3.jpg" alt="Galeri fotoğrafı 3">
+                        <div style="padding:8px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            © 2025 Ferit Birdal. Tüm hakları saklıdır.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
